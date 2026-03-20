@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ServicecallsApplication {
+public class ServiceCallsApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(ServicecallsApplication.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(ServiceCallsApplication.class, args);
+    }
 
 }
